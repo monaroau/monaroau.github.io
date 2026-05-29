@@ -1,0 +1,8 @@
+---
+layout: 'post.njk'
+when: 'May 28, 2026'
+image: 'assets/img/katoomba-swim.webp'
+title: 'Katoomba Swim Club Pointscore Solution'
+body: "As part of my volunteering work for the Katoomba Swim Club I recently took on the responsibility of tracking and preparing the points of swimmers over the course of the summer season. The points are then used to determine recipients of awards at the end of the season. The pointscore is not a simple tally so I used my software knowledge to create a tool for this purpose. One of the categories involves tracking a swimmers best time for each race compared to their earlier performances. Further to this the difference in the current time compared to the previous best is scored in offset increments. The idea is to reward the swimmer with the most consistently improving times. Also on top of all this a swimmer is categorised according to their age group. Other scoring categories are equally as involved. My solution to this was to use the output of the clubs timing equipment which produced a csv file. The csv file was then parsed and inserted into a database. From there an ORM was used to query the database. The environment was set up in docker compose including the database, backend and a frontend. Currently this solution is designed to just work locally. Plans for future improvements include possible configuration of the scoring logic and tracking of multiple datasets to support other clubs.
+"
+---
